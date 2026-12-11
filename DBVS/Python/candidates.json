@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Candidate 1",
+        "party": "Party 1",
+        "photo": "candidates/A.webp",
+        "symbol": "🏏"
+    },
+    {
+        "id": 2,
+        "name": "Candidate 2",
+        "party": "Party 2",
+        "photo": "candidates/B.webp",
+        "symbol": "🎮"
+    },
+    {
+        "id": 3,
+        "name": "Candidate 3",
+        "party": "Party 3",
+        "photo": "candidates/C.webp",
+        "symbol": "🪗"
+    },
+    {
+        "id": 4,
+        "name": "Candidate 4",
+        "party": "Party 4",
+        "photo": "candidates/D.webp",
+        "symbol": "📖"
+    }
+]
